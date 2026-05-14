@@ -1,0 +1,90 @@
+.analytics-container {
+  width: 320px;
+  height: 240px;
+  border-color: var(--cyan-bright);
+}
+
+.analytics-header {
+  background: var(--cyan-bright);
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.analytics-title {
+  color: #000;
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.55rem;
+  color: #000;
+  font-weight: bold;
+}
+
+.blinker {
+  width: 6px;
+  height: 6px;
+  background: #ff0055;
+  border-radius: 50%;
+  animation: pulse-red 1s infinite;
+}
+
+.analytics-body {
+  flex-grow: 1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.graph-wrapper {
+  flex-grow: 1;
+  border-left: 1px solid rgba(0, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+.graph-stroke {
+  fill: none;
+  stroke: var(--cyan-bright);
+  stroke-width: 2;
+}
+
+.smooth-transition {
+  transition: d 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.analytics-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  border-top: 1px solid rgba(0, 255, 255, 0.1);
+  padding-top: 10px;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+}
+
+.m-label {
+  font-size: 0.5rem;
+  color: var(--aqua-soft);
+  opacity: 0.6;
+}
+
+.m-value {
+  font-size: 0.7rem;
+  color: var(--matrix-green);
+  font-weight: bold;
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.2); }
+}

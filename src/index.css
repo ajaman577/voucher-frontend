@@ -1,0 +1,66 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;450;600&display=swap');
+
+:root {
+  --bg-black: #000000;
+  --matrix-green: #00ff41;
+  --cyan-bright: #00ffff;
+  --aqua-soft: #7fffd4;
+  --glass-bg: rgba(0, 0, 0, 0.85);
+  --font-main: 'Fira Code', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  cursor: crosshair;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--matrix-green);
+  font-family: var(--font-main);
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--cyan-bright);
+}
+
+/* src/index.css - Additions */
+
+.window-node {
+  position: absolute !important;
+  display: flex;
+  flex-direction: column;
+  resize: both; /* Enables native browser resizing */
+  overflow: hidden;
+  min-width: 200px;
+  min-height: 150px;
+  background: var(--glass-bg);
+  border: 1px solid var(--matrix-green);
+}
+
+.window-header {
+  cursor: grab;
+  user-select: none;
+}
+
+.window-node:active {
+  cursor: grabbing;
+}

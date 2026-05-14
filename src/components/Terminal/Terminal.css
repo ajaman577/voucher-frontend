@@ -1,0 +1,84 @@
+.terminal-container {
+  width: 550px;
+  height: 320px;
+  border-color: var(--matrix-green);
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.terminal-header {
+  background: var(--matrix-green);
+  padding: 6px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.terminal-title {
+  color: #000;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.window-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.dot.exit { background: #ff5f56; }
+.dot.min { background: #ffbd2e; }
+.dot.max { background: #27c93f; }
+
+.terminal-body {
+  flex-grow: 1;
+  padding: 12px;
+  overflow-y: auto;
+  font-size: 0.8rem;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.log-entry {
+  margin-bottom: 5px;
+  display: flex;
+  gap: 10px;
+}
+
+.prompt {
+  color: var(--cyan-bright);
+}
+
+.text {
+  color: var(--matrix-green);
+}
+
+.cursor {
+  color: var(--matrix-green);
+  animation: blink 1s step-end infinite;
+}
+
+/* Additional logic for the system banner */
+.system-banner {
+  color: var(--cyan-bright);
+  font-size: 0.65rem;
+  margin-bottom: 15px;
+  border-bottom: 1px dashed rgba(0, 255, 65, 0.2);
+  padding-bottom: 10px;
+}
+
+.log-entry .text {
+  word-break: break-all;
+  color: var(--matrix-green);
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}

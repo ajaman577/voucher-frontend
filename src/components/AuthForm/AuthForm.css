@@ -1,0 +1,87 @@
+.auth-container {
+  width: 320px;
+  background: var(--glass-bg);
+  border: 1px solid var(--matrix-green);
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+  backdrop-filter: blur(10px);
+  position: absolute;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-header {
+  background: var(--matrix-green);
+  padding: 5px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.window-title {
+  color: #000;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.auth-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-group label {
+  font-size: 0.7rem;
+  color: var(--cyan-bright);
+}
+
+.input-group input {
+  background: transparent;
+  border: 1px solid rgba(0, 255, 65, 0.3);
+  padding: 8px;
+  color: var(--matrix-green);
+  font-family: inherit;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: var(--cyan-bright);
+  box-shadow: 0 0 5px var(--cyan-bright);
+}
+
+.auth-btn {
+  background: transparent;
+  border: 1px solid var(--matrix-green);
+  color: var(--matrix-green);
+  padding: 10px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: var(--matrix-green);
+  color: #000;
+}
+
+.auth-footer {
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid rgba(0, 255, 65, 0.1);
+}
+
+.toggle-link {
+  background: none;
+  border: none;
+  color: var(--aqua-soft);
+  font-size: 0.65rem;
+  cursor: pointer;
+  text-decoration: underline;
+}

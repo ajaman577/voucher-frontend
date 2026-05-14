@@ -1,0 +1,128 @@
+.deck-container {
+  width: 320px;
+  height: 400px;
+  border-color: var(--cyan-bright);
+}
+
+.deck-header {
+  background: var(--cyan-bright);
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.deck-title {
+  color: #000;
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+.system-led-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.led {
+  width: 6px;
+  height: 6px;
+  background: #000;
+  border-radius: 50%;
+  box-shadow: 0 0 5px #000;
+}
+
+.led.pulse {
+  background: var(--matrix-green);
+  box-shadow: 0 0 8px var(--matrix-green);
+  animation: led-blink 1.5s infinite;
+}
+
+.deck-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  flex-grow: 1;
+}
+
+.label-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.label-bar label {
+  font-size: 0.6rem;
+  color: var(--aqua-soft);
+}
+
+.val-display {
+  font-size: 0.7rem;
+  color: var(--matrix-green);
+}
+
+.shell-range {
+  width: 100%;
+  accent-color: var(--matrix-green);
+  cursor: pointer;
+}
+
+.section-label {
+  font-size: 0.6rem;
+  color: var(--aqua-soft);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.pattern-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pattern-btn {
+  background: rgba(0, 255, 65, 0.05);
+  border: 1px solid rgba(0, 255, 65, 0.3);
+  color: var(--matrix-green);
+  padding: 8px;
+  font-family: inherit;
+  font-size: 0.6rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pattern-btn.active {
+  background: var(--matrix-green);
+  color: #000;
+}
+
+.deck-footer {
+  padding: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border-top: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+.btn-exec {
+  background: var(--matrix-green);
+  color: #000;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-halt {
+  background: transparent;
+  border: 1px solid #ff0055;
+  color: #ff0055;
+  padding: 10px;
+  cursor: pointer;
+}
+
+@keyframes led-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
